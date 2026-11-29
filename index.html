@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Linx — The agent that links everyone</title>
+  <meta name="description" content="Linx is one agent for families, workers, and businesses. Chat only. It remembers both sides and coordinates the work until it is done." />
+  <meta property="og:title" content="Linx" />
+  <meta property="og:description" content="Everyone you need. One chat." />
+  <meta property="og:image" content="/linx-avatar.png" />
+  <link rel="icon" href="/linx-avatar.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a class="brand" href="#top" aria-label="Linx home">
+      <img src="/linx-avatar.png" alt="" width="36" height="36" />
+      <span>Linx</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#families">For families</a>
+      <a href="#workers">For workers</a>
+      <a href="#businesses">For businesses</a>
+    </nav>
+    <a class="btn btn-small" href="#early">Get early access</a>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-atmosphere" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <p class="brand-mark">Linx</p>
+        <h1>The agent that links everyone.</h1>
+        <p class="lede">
+          Families, workers, and businesses all talk to one agent that knows them,
+          remembers everything, and coordinates the work. No dashboards. No group chats.
+          Just text it.
+        </p>
+        <div class="cta-row">
+          <a class="btn" href="#early">Get early access</a>
+          <a class="btn btn-ghost" href="#how">See how it works</a>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="stage">
+          <svg class="web-lines" viewBox="0 0 560 560" fill="none">
+            <path d="M280 280 L110 150" />
+            <path d="M280 280 L450 130" />
+            <path d="M280 280 L470 340" />
+            <path d="M280 280 L160 420" />
+          </svg>
+
+          <div class="faces faces-left">
+            <div class="node-face face-family"></div>
+            <div class="node-face face-family-2"></div>
+          </div>
+          <div class="faces faces-right">
+            <div class="node-face face-worker"></div>
+            <div class="node-face face-biz"></div>
+          </div>
+
+          <article class="float-card card-schedule">
+            <p class="float-kicker">Schedule</p>
+            <p class="float-title">Thu &amp; Sat · 9:00–1:00</p>
+            <p class="float-meta">Family coverage locked</p>
+            <p class="float-chip warn" id="hero-countdown">Expires in 14:32</p>
+          </article>
+
+          <article class="float-card card-offer">
+            <p class="float-kicker">Offer</p>
+            <p class="float-title">Saturday brunch shift</p>
+            <p class="float-meta">$120 · Cafe · 2 openings</p>
+            <p class="float-chip">New for workers</p>
+          </article>
+
+          <article class="float-card card-pay">
+            <p class="float-kicker">Payment</p>
+            <p class="float-title">$120 · Released</p>
+            <p class="float-chip ok">Paid · Sent to bank</p>
+          </article>
+
+          <article class="float-card card-team">
+            <p class="float-kicker">Team</p>
+            <p class="float-title">Weekend coverage set</p>
+            <p class="float-meta">Business · 3 confirmed</p>
+          </article>
+
+          <div class="phone">
+            <div class="phone-bezel">
+              <div class="phone-screen">
+                <header class="app-header">
+                  <span class="app-icon menu" aria-hidden="true"></span>
+                  <div class="app-brand">
+                    <img src="/linx-avatar.png" alt="" width="42" height="42" />
+                  </div>
+                  <span class="app-icon phone-ico" aria-hidden="true"></span>
+                </header>
+
+                <div class="app-thread">
+                  <div class="bubble linx">
+                    Everyone's set for Thursday. Rosa confirmed the morning. The cafe team is covered for Saturday.
+                  </div>
+
+                  <div class="bubble user">Lock both for me</div>
+
+                  <div class="app-card-row">
+                    <img class="app-card-avatar" src="/linx-avatar.png" alt="" width="22" height="22" />
+                    <article class="app-card">
+                      <p class="app-card-head">
+                        <span class="app-card-ico" aria-hidden="true"></span>
+                        Thu · 9:00 AM–1:00 PM
+                      </p>
+                      <p class="app-card-title">Family morning · Cafe brunch</p>
+                      <button class="app-card-btn" type="button">Confirm this visit</button>
+                      <p class="app-card-hint">Locks the schedule for both sides</p>
+                      <p class="app-card-deny">Not this one</p>
+                    </article>
+                  </div>
+                </div>
+
+                <div class="app-composer">
+                  <span class="composer-plus" aria-hidden="true"></span>
+                  <span class="composer-field">Ask anything</span>
+                  <span class="composer-send" aria-hidden="true"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="strip reveal">
+      <p>
+        One conversation. Three sides of every job. Continuity that compounds.
+      </p>
+    </section>
+
+    <section id="people" class="section people">
+      <div class="section-head reveal">
+        <h2>Built for every connection.</h2>
+        <p>Linx is not a marketplace and not a dashboard. It is the agent in the middle.</p>
+      </div>
+
+      <div class="audience-grid">
+        <article id="families" class="audience reveal">
+          <div class="audience-visual av-family">
+            <div class="av-chip">Update</div>
+            <p>“Mom ate well. Rosa stayed until 1.”</p>
+          </div>
+          <p class="eyebrow">Families</p>
+          <h3>Someone you trust, arranged.</h3>
+          <p>
+            Tell Linx the outcome. It coordinates people, timing, backups, and updates
+            so you are not juggling threads when something important is on the line.
+          </p>
+        </article>
+        <article id="workers" class="audience reveal">
+          <div class="audience-visual av-worker">
+            <div class="av-chip">Offer</div>
+            <p>Sat brunch · $120 · Confirm in chat</p>
+          </div>
+          <p class="eyebrow">Workers</p>
+          <h3>Jobs that fit, without a job board.</h3>
+          <p>
+            Offers come in chat. Confirm what you can do. Linx remembers your skills,
+            the days you cannot work, and who you already know well.
+          </p>
+        </article>
+        <article id="businesses" class="audience reveal">
+          <div class="audience-visual av-biz">
+            <div class="av-chip">Team</div>
+            <p>3 confirmed · Gap closed for Saturday</p>
+          </div>
+          <p class="eyebrow">Businesses</p>
+          <h3>Coverage without the ops maze.</h3>
+          <p>
+            Text the schedule. Linx finds the right people, confirms the shift, and
+            keeps the record clean so your team stays focused on the work.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="how" class="section how">
+      <div class="section-head reveal">
+        <h2>Chat is the whole product.</h2>
+        <p>Everything contractual still gets a clear tap. Everything human stays a conversation.</p>
+      </div>
+
+      <div class="how-rail">
+        <article class="how-step reveal">
+          <span class="step-num">01</span>
+          <h3>You say who you are</h3>
+          <p>Family, worker, or business. Onboarding is the chat itself. No wizards. No profile forms.</p>
+        </article>
+        <article class="how-step reveal">
+          <span class="step-num">02</span>
+          <h3>Linx remembers both sides</h3>
+          <p>Preferences, skills, availability, history, and fit. The next match gets better every time.</p>
+        </article>
+        <article class="how-step reveal">
+          <span class="step-num">03</span>
+          <h3>Confirmations lock the work</h3>
+          <p>Offers, matches, backups, check-ins, and reports live as clear moments inside the thread.</p>
+        </article>
+        <article class="how-step reveal">
+          <span class="step-num">04</span>
+          <h3>Backups when plans break</h3>
+          <p>If someone cannot make it, Linx already knows who else fits and who the other side already trusts.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="memory" class="section memory">
+      <div class="memory-layout">
+        <div class="memory-copy reveal">
+          <h2>The memory is the switching cost.</h2>
+          <p>
+            Other apps start from zero every time. Linx keeps the relationship:
+            who works well together, what mattered last time, what burns people out,
+            and what to do when Thursday falls apart.
+          </p>
+          <ul class="memory-list">
+            <li>
+              <strong>People</strong>
+              <span>Families, workers, businesses, and the links between them.</span>
+            </li>
+            <li>
+              <strong>Routines</strong>
+              <span>Preferred times, cannot-work days, care notes, team patterns.</span>
+            </li>
+            <li>
+              <strong>History</strong>
+              <span>Past jobs, reports, confirmations, and who covered whom.</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="memory-stage reveal" aria-hidden="true">
+          <div class="thread">
+            <div class="bubble">Can someone cover Thursday mornings?</div>
+            <div class="card-mini">
+              <p class="mini-label">Match</p>
+              <p class="mini-title">Rosa can cover. She has done this before.</p>
+              <p class="mini-meta">Same rate · Mom already knows her</p>
+            </div>
+            <div class="bubble soft">Confirmed. Report comes when the work is done.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section principles">
+      <div class="section-head reveal">
+        <h2>What Linx is, and is not.</h2>
+      </div>
+      <div class="principle-grid">
+        <article class="principle reveal">
+          <h3>One agent in the middle</h3>
+          <p>Not a feed of profiles. Linx knows both sides and runs the connection.</p>
+        </article>
+        <article class="principle reveal">
+          <h3>Chat first, always</h3>
+          <p>No portals to learn. Talk like a person. Commitments stay clear and auditable.</p>
+        </article>
+        <article class="principle reveal">
+          <h3>Privacy with walls</h3>
+          <p>One brain. Strict boundaries. Each side only sees what they need.</p>
+        </article>
+        <article class="principle reveal">
+          <h3>Human when it matters</h3>
+          <p>Emergencies, no-shows, and sensitive moments escalate to a real person.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section local reveal">
+      <div class="local-panel">
+        <div>
+          <p class="eyebrow">First live vertical</p>
+          <h2>Home care, coordinated in Southwest Florida.</h2>
+          <p>
+            We are starting where trust is highest and the need is recurring:
+            connecting families, caregivers, and licensed local partners through Linx.
+            The same agent model expands to other work from there.
+          </p>
+        </div>
+        <div class="places">
+          <span>North Port</span>
+          <span>Venice</span>
+          <span>Sarasota</span>
+          <span>Port Charlotte</span>
+          <span>Englewood</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="early" class="section early">
+      <div class="early-panel reveal">
+        <img class="early-avatar" src="/linx-avatar.png" alt="" width="72" height="72" />
+        <h2>Tell Linx the outcome.</h2>
+        <p>
+          The iPhone app is in private early access. Leave your email and who you are.
+          We will reach out as we open seats.
+        </p>
+        <form
+          class="early-form"
+          id="early-form"
+          action="https://formspree.io/f/mqpqovoq"
+          method="POST"
+        >
+          <input type="hidden" name="_subject" value="Linx early access" />
+          <label class="sr-only" for="email">Email</label>
+          <input id="email" name="email" type="email" required placeholder="you@email.com" autocomplete="email" />
+          <label class="sr-only" for="role">I am</label>
+          <select id="role" name="role" required>
+            <option value="" disabled selected>I am…</option>
+            <option value="family">Family</option>
+            <option value="worker">Worker / caregiver</option>
+            <option value="business">Business</option>
+          </select>
+          <button class="btn" type="submit">Request access</button>
+        </form>
+        <p class="form-note" id="form-note" hidden>Thanks. We will be in touch.</p>
+        <p class="form-error" id="form-error" hidden>Something went wrong. Email hello@getlinx.io instead.</p>
+        <p class="form-fine">Or write us at <a href="mailto:hello@getlinx.io">hello@getlinx.io</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-brand">
+      <img src="/linx-avatar.png" alt="" width="28" height="28" />
+      <span>Linx</span>
+    </div>
+    <p>The agent that links everyone.</p>
+    <div class="footer-links">
+      <a href="mailto:hello@getlinx.io">hello@getlinx.io</a>
+      <a href="#people">Who it's for</a>
+      <a href="#how">How it works</a>
+    </div>
+    <p class="copyright">© <span id="year"></span> Linx</p>
+  </footer>
+
+  <script src="/main.js"></script>
+</body>
+</html>
