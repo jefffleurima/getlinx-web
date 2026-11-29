@@ -1035,13 +1035,14 @@ p {
 
 .early-form {
   display: grid;
-  grid-template-columns: 1.2fr 1fr auto;
+  grid-template-columns: 1fr auto;
   gap: 0.65rem;
   align-items: stretch;
+  max-width: 420px;
+  margin: 0 auto;
 }
 
-.early-form input,
-.early-form select {
+.early-form input {
   width: 100%;
   padding: 0.85rem 1rem;
   border-radius: 999px;
@@ -1054,8 +1055,7 @@ p {
   transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
-.early-form input:focus,
-.early-form select:focus {
+.early-form input:focus {
   border-color: var(--accent);
   box-shadow: 0 0 0 4px var(--accent-soft);
 }
