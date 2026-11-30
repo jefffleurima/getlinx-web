@@ -466,10 +466,10 @@ p {
   -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round'%3E%3Cpath d='M4 7h16M4 12h16M4 17h16'/%3E%3C/svg%3E");
 }
 
-.app-icon.app-icon-spacer {
-  background: transparent;
-  opacity: 0;
-  pointer-events: none;
+.app-header-spacer {
+  width: 18px;
+  height: 18px;
+  justify-self: center;
 }
 
 .app-thread {
@@ -638,24 +638,19 @@ p {
 }
 
 .composer-send {
-  width: 22px;
-  height: 22px;
+  width: 26px;
+  height: 26px;
   border-radius: 50%;
-  background: var(--accent);
+  background: #4b9be0;
   flex: 0 0 auto;
-  position: relative;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 1px 2px rgba(75, 155, 224, 0.35);
 }
 
-.composer-send::before {
-  content: "";
-  position: absolute;
-  inset: 50% auto auto 50%;
-  width: 8px;
-  height: 8px;
-  translate: -50% -42%;
-  border-left: 1.6px solid #fff;
-  border-top: 1.6px solid #fff;
-  rotate: 45deg;
+.composer-send svg {
+  display: block;
+  shape-rendering: geometricPrecision;
 }
 
 /* Strip */
