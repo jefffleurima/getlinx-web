@@ -1371,3 +1371,25 @@ p {
     height: 34px;
   }
 }
+
+
+.legal-inshort-label {
+  font-size: 0.85rem;
+  font-weight: 700;
+  margin-bottom: 0.55rem;
+  color: var(--ink);
+}
+
+.legal-summary {
+  margin: 0;
+  padding-left: 1.15rem;
+  color: var(--ink);
+}
+
+.legal-summary li + li {
+  margin-top: 0.45rem;
+}
+
+.legal-body .legal-callout {
+  margin-top: 0.85rem;
+}
