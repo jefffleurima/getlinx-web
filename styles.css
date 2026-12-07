@@ -1393,3 +1393,11 @@ p {
 .legal-body .legal-callout {
   margin-top: 0.85rem;
 }
+
+.legal-body .notice {
+  border-left: 3px solid var(--accent, #2f6fed);
+  padding: 10px 14px;
+  background: color-mix(in srgb, var(--accent, #2f6fed) 8%, transparent);
+  font-weight: 600;
+  margin: 1rem 0;
+}
