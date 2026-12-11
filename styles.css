@@ -224,11 +224,20 @@ p {
 }
 
 .lede {
-  max-width: 36ch;
+  max-width: 38ch;
   color: var(--ink-soft);
   font-size: clamp(1.05rem, 1.5vw, 1.2rem);
-  margin-bottom: 1.75rem;
+  margin-bottom: 0.85rem;
   animation: rise 0.9s ease 0.16s both;
+}
+
+.lede-sub {
+  max-width: 36ch;
+  color: var(--ink);
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  animation: rise 0.9s ease 0.2s both;
 }
 
 .cta-row {
@@ -236,6 +245,27 @@ p {
   flex-wrap: wrap;
   gap: 0.75rem;
   animation: rise 0.9s ease 0.24s both;
+}
+
+.example-chips {
+  list-style: none;
+  margin: 1.15rem 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  animation: rise 0.9s ease 0.3s both;
+}
+
+.example-chips li {
+  padding: 0.35rem 0.7rem;
+  border-radius: 999px;
+  border: 1px solid rgba(11, 31, 51, 0.1);
+  background: rgba(255, 255, 255, 0.72);
+  color: var(--ink-soft);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
 }
 
 .hero-visual {
@@ -834,8 +864,19 @@ p {
 
 .memory-copy > p {
   color: var(--ink-soft);
+  margin-bottom: 1rem;
+  max-width: 40ch;
+}
+
+.memory-copy .privacy-line {
   margin-bottom: 1.75rem;
-  max-width: 38ch;
+  padding: 0.85rem 1rem;
+  border-radius: 14px;
+  background: rgba(75, 155, 224, 0.08);
+  border: 1px solid rgba(75, 155, 224, 0.14);
+  color: var(--ink);
+  font-size: 0.95rem;
+  font-weight: 500;
 }
 
 .memory-list {
@@ -1038,16 +1079,32 @@ p {
 
 .early-panel > p {
   color: var(--ink-soft);
-  margin-bottom: 1.5rem;
+  margin-bottom: 1.15rem;
+}
+
+.places-early {
+  justify-content: center;
+  margin: 0 auto 1.5rem;
+}
+
+.places-early span {
+  background: rgba(75, 155, 224, 0.08);
+  border: 1px solid rgba(75, 155, 224, 0.16);
+  color: var(--ink-soft);
 }
 
 .early-form {
   display: grid;
-  grid-template-columns: 1fr auto;
+  grid-template-columns: 1fr;
   gap: 0.65rem;
   align-items: stretch;
-  max-width: 420px;
+  max-width: 440px;
   margin: 0 auto;
+}
+
+.early-form .btn {
+  justify-self: center;
+  min-width: 8.5rem;
 }
 
 .early-form input {
@@ -1206,12 +1263,14 @@ p {
     margin-right: auto;
   }
 
-  .lede {
+  .lede,
+  .lede-sub {
     margin-left: auto;
     margin-right: auto;
   }
 
-  .cta-row {
+  .cta-row,
+  .example-chips {
     justify-content: center;
   }
 
